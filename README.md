@@ -1,1 +1,1 @@
-# Student-Grade-Manager-in-C-
+# Student Grade Manager using C++
